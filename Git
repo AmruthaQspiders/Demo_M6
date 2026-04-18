@@ -52,6 +52,9 @@ git add .
 ## Commit your code
 git commit -m "message"
 
+## To restore code
+git restore filename
+
 
 
 

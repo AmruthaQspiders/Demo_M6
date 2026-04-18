@@ -1,0 +1,71 @@
+Version Control
+
+It is a system that helps you to track , manage and store the changes
+in code over time
+
+resume1.doc
+resumeFinal.doc
+resumeFinalFinal.doc
+
+
+Why we need Version Control?
+
+--> Track changes
+--> Go back to previous version
+--> Collaboration
+--> Backup
+
+
+Git
+--> It is a version control system
+--> It is a tool that helps to track changes in our code
+
+
+Git is called as a decentralized repository
+--> There are 3 stages i Git
+
+   Working Directory   ------->   Local Repository   ------>  Global Repository(GitHub)
+                       commits                        push
+
+
+
+git --version   --> to check if git is installed and check version
+
+## To configure our identity
+git config --global user.name "Your name"
+git config --global user.email "Your mail id"
+
+## To verify if its saved
+git config --global --list
+
+
+## Initialize git --> now project will get tracked
+git init
+
+## Check the project status
+git status
+
+## Add the files for staging
+git add filename
+git add .
+
+## Commit your code
+git commit -m "message"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

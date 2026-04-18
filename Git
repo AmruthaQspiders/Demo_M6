@@ -56,6 +56,22 @@ git commit -m "message"
 git restore filename
 
 
+GitHub
+--> It is a distributed cloud decentralized repository
+--> We can maintain source code , framework , CRS doc , build of application in one place
+
+2 softwares involved in GitRepository :
+1) Git HUB - cloud based repository
+2) Git     - Software installed in client machine
+
+
+Advantages
+--> Collaboration
+--> Code Backup
+--> Version History
+--> Works with git
+--> Access anywhere
+--> Integrate with other tools (Jenkins)
 
 
 
